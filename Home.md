@@ -1,6 +1,6 @@
 # FlutterProbe Wiki
 
-Welcome to the FlutterProbe wiki. This documentation covers architecture details, development guides, and operational procedures that complement the main docs at [flutterprobe.com](https://flutterprobe.com).
+Welcome to the FlutterProbe wiki. This documentation covers architecture details, development guides, and operational procedures that complement the main docs at [flutterprobe.dev](https://flutterprobe.dev).
 
 ## Quick Links
 
@@ -11,21 +11,24 @@ Welcome to the FlutterProbe wiki. This documentation covers architecture details
 - [Android Integration Guide](Android-Integration-Guide) — Android-specific setup and ADB usage
 - [CI/CD Integration](CI-CD-Integration) — Running FlutterProbe in CI pipelines
 - [Cloud Providers](Cloud-Providers) — BrowserStack, SauceLabs, AWS Device Farm, Firebase Test Lab, LambdaTest
+- [Composite Tests](Composite-Tests) — Multi-device coordinated testing
 - [Troubleshooting](Troubleshooting) — Common issues and solutions
 - [Release Process](Release-Process) — How to cut a release
 - [Security](Security) — Security practices and vulnerability reporting
 
 ## Project Status
 
-FlutterProbe is in active development. Current version: **0.1.0**.
+FlutterProbe is in active development. Current version: **0.12.0**.
 
 ### Repository Structure
 
 | Directory | Description |
 |---|---|
 | `cmd/probe/` | CLI entry point |
-| `internal/` | Go packages (parser, runner, probelink, device, ios, cloud, ai, etc.) |
+| `cmd/probe-mcp/` | Standalone MCP server binary |
+| `internal/` | Go packages (parser, runner, probelink, device, ios, cloud, ai, mcp, etc.) |
 | `probe_agent/` | Dart package that runs on-device |
+| `studio/` | FlutterProbe Studio — Wails desktop app (beta preview) |
 | `tools/probe-convert/` | Multi-format test converter |
 | `website/` | Documentation site (Starlight/Astro) |
 | `tests/` | E2E test suites and health checks |
